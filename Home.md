@@ -9,7 +9,7 @@ Welcome to the gitbook-api wiki!
 |name|url|
 |----|----|
 |get author info|[https://api.gitbook.com/author/{user_name}](Author-API#httpsapigitbookcomauthorwizardforcel)|
-|get book info|[https://api.gitbook.com/book/{user_name}/{book_name}](https://api.gitbook.com/book/wizardforcel/vbird-linux-basic-4e)|
+|get book info|[https://api.gitbook.com/book/{user_name}/{book_name}](Book-API#httpsapigitbookcombookwizardforcelvbird-linux-basic-4e)|
 |get book discussions|[https://api.gitbook.com/book/{user_name}/{book_name}/discussions/](https://api.gitbook.com/book/wizardforcel/vbird-linux-basic-4e/discussions/)
 |get user books|https://api.gitbook.com/author/{user_name}/books|
 |get user book content|https://api.gitbook.com/book/wizardforcel/vbird-linux-basic-4e/contents/|
